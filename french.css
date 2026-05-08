@@ -1,0 +1,182 @@
+/* ===== GENERAL ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+/* ===== TITLE ===== */
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* ===== CART BADGE ===== */
+
+.cart-badge {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* ===== SEARCH BAR ===== */
+
+#search {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+/* ===== LAYOUT ===== */
+
+.container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* ===== PRODUCTS ===== */
+
+.products {
+    flex: 2;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.product {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product h3 {
+    margin: 10px 0;
+    color: #222;
+}
+
+.product p {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* ===== BUTTONS ===== */
+
+button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-btn {
+    background-color: #28a745;
+    color: white;
+}
+
+.add-btn:hover {
+    background-color: #218838;
+}
+
+.add-btn:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+
+/* ===== CART ===== */
+
+.cart {
+    flex: 1;
+    min-width: 280px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.cart h2 {
+    margin-bottom: 15px;
+}
+
+.cart-item {
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+}
+
+.cart-item h4 {
+    margin-bottom: 5px;
+}
+
+.cart-item p {
+    margin: 5px 0;
+}
+
+/* ===== CART BUTTONS ===== */
+
+.qty-btn {
+    background-color: #007bff;
+    color: white;
+    margin-right: 5px;
+}
+
+.qty-btn:hover {
+    background-color: #0056b3;
+}
+
+.remove-btn {
+    background-color: red;
+    color: white;
+}
+
+.remove-btn:hover {
+    background-color: darkred;
+}
+
+.clear-btn {
+    width: 100%;
+    margin-top: 15px;
+    background-color: black;
+    color: white;
+}
+
+.clear-btn:hover {
+    background-color: #333;
+}
+
+/* ===== EMPTY MESSAGE ===== */
+
+.empty {
+    color: gray;
+    font-style: italic;
+}
+
+/* ===== TOTAL ===== */
+
+#total {
+    margin-top: 15px;
+    color: #000;
+}
